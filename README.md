@@ -28,15 +28,6 @@ The app allows users to **log in** with their first name and student ID, select 
   - **Separation of concerns**: API layer, Activities, and Adapters.  
   - Error handling for network and parsing failures.  
 
----
-
-## 📸 Screenshots
-
-| Login Screen | Dashboard Screen |
-|--------------|------------------|
-| ![Login](screenshots/login.png) | ![Dashboard](screenshots/dashboard.png) |
-
-*(Add your actual screenshots in a `screenshots/` folder in the repo)*
 
 ---
 
